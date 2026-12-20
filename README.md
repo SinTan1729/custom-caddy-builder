@@ -22,3 +22,4 @@ A workflow checks updates for `caddy` and the plugins daily, and builds new dock
 - [github.com/mholt/caddy-ratelimit](https://pkg.go.dev/github.com/mholt/caddy-ratelimit)
 - [github.com/caddy-dns/desec](https://pkg.go.dev/github.com/caddy-dns/desec)
 - [github.com/SinTan1729/caddy-wikijs-metatags](https://pkg.go.dev/github.com/SinTan1729/caddy-wikijs-metatags)
+- [github.com/SinTan1729/caddy-mib](https://pkg.go.dev/github.com/SinTan1729/caddy-mib)
