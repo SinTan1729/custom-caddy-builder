@@ -19,7 +19,7 @@ RUN mkdir -p /out && \
       --with github.com/mholt/caddy-ratelimit@v0.1.0 \
       --with github.com/caddy-dns/desec@v1.1.1 \
       --with github.com/SinTan1729/caddy-wikijs-metatags@v0.4.5 \
-      --with github.com/SinTan1729/caddy-mib@v1.1.3
+      --with github.com/SinTan1729/caddy-mib@v1.1.2
 
 # Export only the compiled binary with Buildx's local exporter.
 FROM scratch AS artifact
